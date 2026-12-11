@@ -1,0 +1,9 @@
+TEAM PROJECT NOTES
+
+Project: Team Task Tracker
+
+Team Lead: Trust
+
+Current Status: Initial planning
+
+Next Step: Begin feature development

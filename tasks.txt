@@ -1,0 +1,7 @@
+TEAM TASK TRACKER
+
+1. Design the application interface.
+2. Build the user authentication system.
+3. Develop the task management feature.
+4. Test the application.
+
