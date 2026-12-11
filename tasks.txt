@@ -4,4 +4,6 @@ TEAM TASK TRACKER
 2. Build the user authentication system.
 3. Develop the task management feature.
 4. Test the application.
+5. Improve the application dashboard design.
+
 
